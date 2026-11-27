@@ -53,8 +53,8 @@
     </target>
 
     <target name="book_reviews.deploy">
-        <copy file="${book_reviews.home}/build/index.html" tofile="Books.html" overwrite="true"/>
-        <copy file="${book_reviews.home}/build/index.html" tofile="BooksBackLog.html" overwrite="true"/>
+        <symlink link="${basedir}/Books.html" resource="BookReviews/index.html" overwrite="true"/>
+        <symlink link="${basedir}/BooksBackLog.html" resource="BookRevies/index.html" overwrite="true"/>
     </target>
 
     <target name="se_book_reviews.deploy">
